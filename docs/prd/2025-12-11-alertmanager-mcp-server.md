@@ -623,7 +623,7 @@ Response:
 ### Phase 6: Rollout
 - [x] Create wrapper script at `/Users/bborbe/.claude/scripts/alertmanager-wrapper.sh`
 - [x] Configure TeamVault credential fetching (username and password)
-- [x] Add MCP configurations to `~/Documents/Obsidian/.claude/mcp-seibert.json`
+- [x] Add MCP configurations to the vault's `.claude/mcp-seibert.json`
 - [x] Test connection with alertmanager-dev (verified tools showing)
 - [x] Test `get_alerts` tool with dev environment (100 alerts returned)
 - [x] Verify summary view reduces token usage dramatically (8 fields vs full alert object)
